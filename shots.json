@@ -1,0 +1,6 @@
+[
+  { "name": "1-grid.jpg", "query": "?shot=grid" },
+  { "name": "2-draft.jpg", "query": "?shot=draft" },
+  { "name": "3-items.jpg", "query": "?shot=items" },
+  { "name": "4-finish.jpg", "query": "?shot=finish" }
+]
